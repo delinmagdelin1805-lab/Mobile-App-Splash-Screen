@@ -1,0 +1,243 @@
+/* Reset */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  overflow:hidden;
+
+  background:#020617;
+
+  font-family:'Poppins', sans-serif;
+}
+
+/* Splash Screen */
+
+.splash{
+  width:100%;
+
+  height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  position:relative;
+
+  overflow:hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #7c3aed,
+      #ec4899
+    );
+}
+
+/* Glow */
+
+.glow{
+  position:absolute;
+
+  border-radius:50%;
+
+  filter:blur(60px);
+
+  opacity:0.4;
+}
+
+/* Glow One */
+
+.one{
+  width:300px;
+  height:300px;
+
+  background:white;
+
+  top:-80px;
+  left:-80px;
+}
+
+/* Glow Two */
+
+.two{
+  width:250px;
+  height:250px;
+
+  background:#ffffff;
+
+  bottom:-80px;
+  right:-80px;
+}
+
+/* Content */
+
+.content{
+  text-align:center;
+
+  color:white;
+
+  z-index:10;
+}
+
+/* Logo */
+
+.logo{
+  width:140px;
+  height:140px;
+
+  border-radius:40px;
+
+  margin:auto auto 35px;
+
+  background:
+    rgba(255,255,255,0.15);
+
+  backdrop-filter:blur(12px);
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  animation:
+    float 3s ease-in-out infinite;
+}
+
+/* Icon */
+
+.logo i{
+  font-size:60px;
+}
+
+/* Heading */
+
+.content h1{
+  font-size:64px;
+
+  margin-bottom:18px;
+
+  font-weight:800;
+}
+
+/* Paragraph */
+
+.content p{
+  font-size:20px;
+
+  color:#f8fafc;
+
+  margin-bottom:40px;
+
+  line-height:1.8;
+}
+
+/* Loader */
+
+.loader{
+  display:flex;
+
+  justify-content:center;
+
+  gap:12px;
+}
+
+/* Dots */
+
+.loader span{
+  width:16px;
+  height:16px;
+
+  border-radius:50%;
+
+  background:white;
+
+  animation:
+    bounce 0.6s infinite alternate;
+}
+
+/* Delay */
+
+.loader span:nth-child(2){
+  animation-delay:0.2s;
+}
+
+.loader span:nth-child(3){
+  animation-delay:0.4s;
+}
+
+/* Floating Animation */
+
+@keyframes float{
+
+  0%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-15px);
+  }
+
+  100%{
+    transform:translateY(0);
+  }
+
+}
+
+/* Bounce Animation */
+
+@keyframes bounce{
+
+  from{
+    transform:translateY(0);
+    opacity:0.5;
+  }
+
+  to{
+    transform:translateY(-12px);
+    opacity:1;
+  }
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+  .content h1{
+    font-size:44px;
+  }
+
+  .content p{
+    font-size:17px;
+
+    padding:0 20px;
+  }
+
+  .logo{
+    width:110px;
+    height:110px;
+  }
+
+  .logo i{
+    font-size:48px;
+  }
+
+}
